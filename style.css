@@ -1,0 +1,90 @@
+/* style.css – PREMIUM VALENTINE VERSION */
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    margin: 0;
+    background: linear-gradient(135deg,#6a0dad,#ffd60a);
+    overflow: hidden;
+}
+
+/* center everything */
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+/* main question */
+#question {
+    font-size: 54px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: white;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.3);
+}
+
+/* button container */
+#options {
+    margin-top: 25px;
+}
+
+/* GLASSMORPHISM BUTTON STYLE */
+button {
+    padding: 16px 34px;
+    margin: 0 12px;
+    font-size: 22px;
+    font-family: "Times New Roman", Times, serif;
+    color: #ffd60a;
+
+    background: rgba(90, 24, 154, 0.6);
+    backdrop-filter: blur(8px);
+
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.2);
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* hover glow */
+button:hover {
+    transform: translateY(-3px) scale(1.03);
+    background: rgba(123,44,191,0.8);
+    box-shadow: 0 0 18px rgba(255,214,10,0.7);
+}
+
+/* click press effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* subtle floating animation for container */
+#container {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+.heart {
+    position: fixed;
+    top: -20px;
+    font-size: 20px;
+    animation: fall linear forwards;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
